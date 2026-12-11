@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HyperQR",
-            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.1/HyperQR.zip",
-            checksum: "ccb79509460d2631875ff67034c0abfc57a35e102d8361f3c3038be7e75becfe"
+            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.2/HyperQR.zip",
+            checksum: "aa8b2b8651452e3bae7300cea8ab7827af2f2af4dd3bff5ebbbeacd0a3df6cfd"
         )
     ]
 )
